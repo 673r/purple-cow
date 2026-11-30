@@ -45,8 +45,8 @@ Drop one file in — or run `./install.sh` — and it works everywhere:
 ### Option 1: One-Command Installer (macOS / Linux / WSL)
 
 ```bash
-git clone https://github.com/<your-username>/purple-cow-ai-skill.git
-cd purple-cow-ai-skill
+git clone https://github.com/673r/purple-cow.git
+cd purple-cow
 chmod +x install.sh
 ./install.sh --target all
 ```
@@ -96,7 +96,7 @@ Unlike shallow 1-page prompt summaries, this repository codifies **every single 
 ## Repository Tree
 
 ```text
-purple-cow-ai-skill/
+purple-cow/
 ├── SKILL.md                                        # Agent Skills standard master skill
 ├── README.md                                       # Documentation & visual architecture
 ├── AGENTS.md                                       # OpenAI Codex & universal agents
