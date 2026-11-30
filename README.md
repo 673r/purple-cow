@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.jpg" alt="Purple Cow — AI Skill for Developers" width="100%" />
+  <img src="./assets/logo.png" alt="Purple Cow — AI Skill for Developers" width="100%" />
 </p>
 
 # Purple Cow AI Skill (`purple-cow-marketing`)
