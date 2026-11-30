@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 310" width="820" height="310">
+  <rect width="820" height="310" rx="12" fill="#0F111A"/>
+  <text x="40" y="40" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="700">The Squeeze Game &amp; Post-Consumption Reality</text>
+  <text x="40" y="62" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">Seth Godin (pp. 11, 13): Infinite choices and shrinking attention crush ordinary products into invisibility.</text>
+
+  <!-- Left box: The Squeeze Game -->
+  <rect x="44" y="92" width="350" height="190" rx="8" fill="#181B29" stroke="#334155" stroke-width="1.5"/>
+  <text x="219" y="122" text-anchor="middle" fill="#F87171" font-family="ui-monospace, monospace" font-size="12" font-weight="700">SHRINKING ATTENTION</text>
+  <line x1="219" y1="130" x2="219" y2="156" stroke="#F87171" stroke-width="2.5"/>
+  <polygon points="213,154 219,165 225,154" fill="#F87171"/>
+
+  <text x="219" y="192" text-anchor="middle" fill="#E9D5FF" font-family="system-ui, sans-serif" font-size="15" font-weight="700">YOUR PRODUCT</text>
+
+  <text x="108" y="192" text-anchor="middle" fill="#A855F7" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Word of Mouth</text>
+  <line x1="154" y1="188" x2="174" y2="188" stroke="#A855F7" stroke-width="2"/>
+  <text x="330" y="192" text-anchor="middle" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12" font-weight="600">User Inertia</text>
+  <line x1="264" y1="188" x2="284" y2="188" stroke="#94A3B8" stroke-width="2"/>
+
+  <line x1="219" y1="244" x2="219" y2="218" stroke="#F59E0B" stroke-width="2.5"/>
+  <polygon points="213,220 219,209 225,220" fill="#F59E0B"/>
+  <text x="219" y="266" text-anchor="middle" fill="#FBBF24" font-family="ui-monospace, monospace" font-size="12" font-weight="700">EXPLODING CHOICES</text>
+
+  <!-- Right box: Available Choices vs Available Time -->
+  <rect x="426" y="92" width="350" height="190" rx="8" fill="#181B29" stroke="#334155" stroke-width="1.5"/>
+  <text x="450" y="122" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Why "Slightly Better" Fails Today</text>
+
+  <!-- Rising arrow: Choices -->
+  <line x1="460" y1="220" x2="730" y2="142" stroke="#A855F7" stroke-width="3.5"/>
+  <polygon points="725,137 739,139 729,149" fill="#A855F7"/>
+  <text x="595" y="164" fill="#E9D5FF" font-family="system-ui, sans-serif" font-size="13" font-weight="600" transform="rotate(-16 595 164)">Available Choices (500+ alternatives)</text>
+
+  <!-- Falling arrow: Time -->
+  <line x1="460" y1="196" x2="730" y2="254" stroke="#F87171" stroke-width="3.5"/>
+  <polygon points="729,247 739,256 725,259" fill="#F87171"/>
+  <text x="588" y="244" fill="#FCA5A5" font-family="system-ui, sans-serif" font-size="13" font-weight="600" transform="rotate(12 588 244)">Available Time &amp; Patience</text>
+</svg>
